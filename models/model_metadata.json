@@ -1,0 +1,31 @@
+{
+  "numerical_features": [
+    "Average Cost for two",
+    "Has Table booking",
+    "Has Online delivery",
+    "Is delivering now",
+    "Price range",
+    "Aggregate rating",
+    "Votes"
+  ],
+  "categorical_features": [
+    "City"
+  ],
+  "feature_columns": [
+    "City",
+    "Average Cost for two",
+    "Has Table booking",
+    "Has Online delivery",
+    "Is delivering now",
+    "Price range",
+    "Aggregate rating",
+    "Votes"
+  ],
+  "package_versions": {
+    "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  }
+}

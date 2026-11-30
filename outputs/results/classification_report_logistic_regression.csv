@@ -1,0 +1,102 @@
+,precision,recall,f1-score,support
+Afghani,0.0217,1.0,0.0426,1.0
+African,0.0,0.0,0.0,0.0
+American,0.0,0.0,0.0,56.0
+Andhra,0.1111,1.0,0.2,1.0
+Arabian,0.0,0.0,0.0,1.0
+Asian,0.0,0.0,0.0,15.0
+Asian Fusion,0.0,0.0,0.0,0.0
+Assamese,0.0,0.0,0.0,1.0
+Awadhi,0.0,0.0,0.0,1.0
+BBQ,0.0714,0.25,0.1111,4.0
+Bakery,0.0,0.0,0.0,124.0
+Bar Food,0.0,0.0,0.0,2.0
+Bengali,0.0,0.0,0.0,4.0
+Beverages,0.0,0.0,0.0,16.0
+Bihari,0.0,0.0,0.0,1.0
+Biryani,0.0,0.0,0.0,22.0
+Brazilian,0.75,0.75,0.75,4.0
+Breakfast,0.1111,0.2,0.1429,5.0
+British,0.1538,1.0,0.2667,2.0
+Burger,0.0833,0.0435,0.0571,23.0
+Burmese,0.0476,1.0,0.0909,1.0
+Cafe,0.2222,0.0161,0.0301,124.0
+Caribbean,0.2,1.0,0.3333,1.0
+Chinese,0.0,0.0,0.0,171.0
+Coffee and Tea,0.0909,0.5,0.1538,2.0
+Contemporary,0.0,0.0,0.0,1.0
+Continental,0.1579,0.0638,0.0909,47.0
+Desserts,0.0,0.0,0.0,30.0
+Drinks Only,0.0,0.0,0.0,0.0
+European,0.0769,0.0833,0.08,12.0
+Fast Food,0.0,0.0,0.0,135.0
+Filipino,0.0,0.0,0.0,1.0
+Finger Food,0.0,0.0,0.0,16.0
+French,0.0,0.0,0.0,3.0
+German,0.0,0.0,0.0,1.0
+Goan,0.1538,1.0,0.2667,2.0
+Greek,0.0,0.0,0.0,1.0
+Grill,0.0,0.0,0.0,0.0
+Gujarati,0.0,0.0,0.0,1.0
+Hawaiian,0.0,0.0,0.0,1.0
+Healthy Food,0.0588,0.0909,0.0714,11.0
+Hyderabadi,0.0,0.0,0.0,2.0
+Ice Cream,0.0,0.0,0.0,36.0
+Indian,1.0,0.1,0.1818,10.0
+International,0.0,0.0,0.0,3.0
+Italian,0.0,0.0,0.0,47.0
+Japanese,0.0,0.0,0.0,14.0
+Juices,0.0,0.0,0.0,2.0
+Kashmiri,0.0,0.0,0.0,3.0
+Kebab,0.5,1.0,0.6667,2.0
+Kerala,0.4,0.6667,0.5,3.0
+Korean,0.0,0.0,0.0,2.0
+Latin American,0.0,0.0,0.0,1.0
+Lebanese,0.0,0.0,0.0,5.0
+Lucknowi,0.0,0.0,0.0,1.0
+Maharashtrian,0.3333,1.0,0.5,1.0
+Malaysian,0.0,0.0,0.0,1.0
+Mediterranean,0.1,0.1667,0.125,6.0
+Mexican,0.0,0.0,0.0,12.0
+Middle Eastern,0.0385,1.0,0.0741,1.0
+Mithai,0.1333,0.0816,0.1013,49.0
+Modern Australian,0.0,0.0,0.0,1.0
+Modern Indian,0.0,0.0,0.0,3.0
+Mughlai,0.0,0.0,0.0,43.0
+Naga,0.0,0.0,0.0,1.0
+Nepalese,0.0,0.0,0.0,1.0
+New American,0.0,0.0,0.0,0.0
+North Eastern,0.0,0.0,0.0,1.0
+North Indian,0.4,0.0033,0.0066,599.0
+Oriya,0.0,0.0,0.0,0.0
+Pakistani,0.0,0.0,0.0,2.0
+Parsi,0.0,0.0,0.0,1.0
+Pizza,0.0,0.0,0.0,47.0
+Portuguese,0.0,0.0,0.0,1.0
+Rajasthani,0.25,1.0,0.4,1.0
+Raw Meats,0.0526,0.0455,0.0488,22.0
+Restaurant Cafe,1.0,1.0,1.0,1.0
+Salad,0.0,0.0,0.0,0.0
+Sandwich,0.0,0.0,0.0,1.0
+Seafood,0.0667,0.1,0.08,10.0
+Singaporean,0.0,0.0,0.0,0.0
+South American,0.0,0.0,0.0,0.0
+South Indian,0.0,0.0,0.0,53.0
+Southern,0.0,0.0,0.0,1.0
+Spanish,0.0,0.0,0.0,1.0
+Steak,0.0,0.0,0.0,3.0
+Street Food,0.125,0.0213,0.0364,47.0
+Sunda,1.0,1.0,1.0,1.0
+Sushi,0.0,0.0,0.0,3.0
+Taiwanese,0.0,0.0,0.0,0.0
+Tapas,0.0,0.0,0.0,0.0
+Tea,0.0,0.0,0.0,3.0
+Thai,0.0,0.0,0.0,6.0
+Tibetan,0.0,0.0,0.0,4.0
+Turkish,0.0,0.0,0.0,1.0
+Vietnamese,0.0,0.0,0.0,1.0
+Western,0.0,0.0,0.0,0.0
+World Cuisine,0.0,0.0,0.0,1.0
+accuracy,0.022,0.022,0.022,0.022
+macro avg,0.0787,0.1549,0.0756,1905.0
+weighted avg,0.1642,0.022,0.02,1905.0

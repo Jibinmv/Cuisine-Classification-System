@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+*.egg-info/
+.env
+.DS_Store
+models/*.joblib

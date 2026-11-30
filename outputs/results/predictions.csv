@@ -1,0 +1,1906 @@
+,Actual_Cuisine,Predicted_Cuisine,Prediction_Probability
+0,Bakery,Nepalese,0.5551
+1,Continental,North Indian,0.35
+2,Goan,Cafe,0.225
+3,North Indian,North Indian,0.8253
+4,Burger,Lebanese,0.305
+5,North Indian,North Indian,0.435
+6,North Eastern,Fast Food,0.335
+7,Italian,European,0.245
+8,Modern Indian,North Indian,0.475
+9,North Indian,North Indian,0.565
+10,Brazilian,Lebanese,0.335
+11,Ice Cream,North Indian,0.615
+12,North Indian,Fast Food,0.445
+13,American,French,0.39
+14,North Indian,Bakery,0.6082
+15,Fast Food,North Indian,0.275
+16,North Indian,North Indian,0.435
+17,Ice Cream,Ice Cream,0.24
+18,Pizza,Cafe,0.28
+19,Chinese,Continental,0.375
+20,Bakery,Mithai,0.373
+21,North Indian,North Indian,0.58
+22,South Indian,North Indian,0.295
+23,North Indian,North Indian,0.82
+24,North Indian,North Indian,0.47
+25,North Indian,North Indian,0.83
+26,North Indian,North Indian,0.95
+27,American,Spanish,0.505
+28,Fast Food,Raw Meats,0.439
+29,Chinese,Nepalese,0.5551
+30,Mediterranean,North Indian,0.18
+31,Chinese,Raw Meats,0.4339
+32,Mughlai,Healthy Food,0.3115
+33,North Indian,Fast Food,0.349
+34,South Indian,Fast Food,0.765
+35,Healthy Food,Indian,0.285
+36,North Indian,Mithai,0.2454
+37,Andhra,Andhra,0.565
+38,Raw Meats,South Indian,0.46
+39,Burmese,North Indian,0.47
+40,North Indian,North Indian,0.465
+41,North Indian,Bakery,0.465
+42,Nepalese,Nepalese,0.5551
+43,Cafe,Cafe,0.675
+44,Chinese,Chinese,0.27
+45,Cafe,North Indian,0.185
+46,North Indian,Bakery,0.6
+47,North Indian,North Indian,0.755
+48,North Indian,Pizza,0.38
+49,South Indian,Tea,0.1975
+50,Bakery,Ice Cream,0.295
+51,Sushi,Brazilian,0.465
+52,North Indian,Bakery,0.7037
+53,Chinese,Kashmiri,0.4809
+54,Biryani,North Eastern,0.3921
+55,North Indian,Mithai,0.2239
+56,Fast Food,South Indian,0.2733
+57,Bakery,Hyderabadi,0.3918
+58,Ice Cream,Bakery,0.455
+59,Desserts,Mexican,0.545
+60,Desserts,Mithai,0.5435
+61,Chinese,North Indian,0.5058
+62,American,Seafood,0.575
+63,American,American,0.62
+64,Malaysian,Chinese,0.48
+65,Chinese,Raw Meats,0.5663
+66,Chinese,North Indian,0.505
+67,North Indian,North Indian,0.66
+68,Sunda,Sunda,0.635
+69,Cafe,North Indian,0.575
+70,Chinese,North Indian,0.9
+71,Healthy Food,South Indian,0.32
+72,North Indian,Chinese,0.665
+73,Finger Food,Asian,0.365
+74,Italian,Italian,0.27
+75,North Indian,Lucknowi,0.5606
+76,North Indian,Cafe,0.6137
+77,Italian,Chinese,0.61
+78,North Indian,Bakery,0.585
+79,Beverages,Mithai,0.1851
+80,Pizza,Raw Meats,0.4339
+81,North Indian,North Indian,0.825
+82,Cafe,North Indian,0.42
+83,North Indian,North Indian,0.505
+84,American,North Indian,0.22
+85,North Indian,Fast Food,0.395
+86,Cafe,Cafe,0.5767
+87,North Indian,Ice Cream,0.4082
+88,North Indian,North Indian,0.5429
+89,North Indian,North Indian,0.43
+90,European,Cafe,0.545
+91,Chinese,Continental,0.58
+92,North Indian,Ice Cream,0.4172
+93,North Indian,North Indian,0.4303
+94,Breakfast,Cafe,0.335
+95,Cafe,Cafe,0.275
+96,Pizza,North Indian,0.495
+97,Pizza,North Indian,0.475
+98,Desserts,Chinese,0.45
+99,North Indian,Fast Food,0.349
+100,Beverages,Chinese,0.1363
+101,Chinese,Lucknowi,0.5128
+102,Ice Cream,Ice Cream,0.4082
+103,Steak,American,0.475
+104,Cafe,North Indian,0.37
+105,Burger,Southern,0.33
+106,Bakery,Mithai,0.373
+107,Breakfast,American,0.4
+108,Bakery,North Indian,0.4004
+109,North Indian,Bakery,0.4034
+110,Cafe,Desserts,0.48
+111,Fast Food,Ice Cream,0.4807
+112,North Indian,North Indian,0.615
+113,Chinese,Ice Cream,0.4979
+114,Bakery,Bakery,0.32
+115,Bakery,Bakery,0.4
+116,North Indian,Raw Meats,0.609
+117,North Indian,Kashmiri,0.2945
+118,North Indian,Biryani,0.4149
+119,Continental,North Indian,0.585
+120,Chinese,Finger Food,0.495
+121,Bakery,Chinese,0.7308
+122,Mithai,Fast Food,0.5631
+123,North Indian,Bakery,0.5992
+124,North Indian,Healthy Food,0.3115
+125,North Indian,North Indian,0.845
+126,Ice Cream,Bakery,0.415
+127,Mughlai,Nepalese,0.5551
+128,Thai,North Indian,0.535
+129,Ice Cream,Desserts,0.4
+130,North Indian,Mithai,0.28
+131,North Indian,North Indian,0.86
+132,Italian,North Indian,0.52
+133,Pizza,North Indian,0.845
+134,North Indian,Ice Cream,0.1976
+135,Bakery,Lucknowi,0.5128
+136,North Indian,North Indian,0.735
+137,Mughlai,North Indian,0.5981
+138,Italian,North Indian,0.375
+139,Cafe,North Indian,0.4582
+140,North Indian,Tibetan,0.3423
+141,Brazilian,Fast Food,0.1981
+142,Mughlai,Raw Meats,0.6583
+143,Chinese,North Indian,0.355
+144,North Indian,Nepalese,0.5551
+145,Gujarati,Cafe,0.475
+146,Chinese,North Indian,0.71
+147,American,American,0.205
+148,Ice Cream,Bakery,0.405
+149,Ice Cream,Bakery,0.335
+150,North Indian,Burger,0.395
+151,Bakery,Ice Cream,0.4082
+152,Ice Cream,Pizza,0.6639
+153,Seafood,Continental,0.325
+154,North Indian,North Indian,0.225
+155,Bengali,Chinese,0.65
+156,Continental,North Indian,0.335
+157,Bakery,Fast Food,0.605
+158,North Indian,North Indian,0.35
+159,Desserts,Tea,0.32
+160,North Indian,North Indian,0.3905
+161,North Indian,North Indian,0.86
+162,American,Fast Food,0.36
+163,Italian,North Indian,0.365
+164,Fast Food,Chinese,0.71
+165,North Indian,Bakery,0.35
+166,North Indian,Tea,0.1975
+167,North Indian,North Eastern,0.5324
+168,North Indian,North Indian,0.3584
+169,Cafe,North Indian,0.515
+170,Mexican,Burger,0.37
+171,North Indian,Cafe,0.6479
+172,Fast Food,Chinese,0.1363
+173,Bakery,Fast Food,0.41
+174,Cafe,North Indian,0.7152
+175,North Indian,North Indian,0.53
+176,Cafe,Cafe,0.62
+177,Portuguese,North Indian,0.293
+178,North Indian,Ice Cream,0.635
+179,Bakery,Tea,0.1975
+180,North Indian,North Indian,0.4901
+181,North Indian,Continental,0.48
+182,North Indian,North Indian,0.935
+183,North Indian,North Indian,0.5693
+184,South Indian,Bakery,0.6372
+185,American,North Indian,0.745
+186,North Indian,South Indian,0.515
+187,Ice Cream,Chinese,0.6483
+188,Street Food,Mithai,0.373
+189,North Indian,Continental,0.465
+190,Healthy Food,North Indian,0.355
+191,North Indian,Fast Food,0.57
+192,North Indian,North Indian,0.785
+193,Ice Cream,Beverages,0.44
+194,North Indian,North Indian,0.68
+195,Cafe,Pizza,0.16
+196,Fast Food,Tea,0.24
+197,Chinese,North Indian,0.61
+198,Seafood,French,0.525
+199,Desserts,Desserts,0.325
+200,Cafe,Cafe,0.68
+201,Chinese,American,0.285
+202,North Indian,Tibetan,0.3423
+203,Chinese,Cafe,0.42
+204,Cafe,Bakery,0.4164
+205,Cafe,Cafe,0.715
+206,Cafe,Cafe,0.425
+207,North Indian,North Indian,0.275
+208,Bakery,Chinese,0.2686
+209,North Indian,North Indian,0.495
+210,Fast Food,North Indian,0.34
+211,Cafe,Chinese,0.5639
+212,Italian,North Indian,0.38
+213,North Indian,Cafe,0.67
+214,Chinese,Pizza,0.4183
+215,Mithai,Mithai,0.373
+216,North Indian,Biryani,0.4681
+217,Fast Food,North Indian,0.7361
+218,North Indian,North Indian,0.695
+219,North Indian,Raw Meats,0.4736
+220,Continental,Cafe,0.35
+221,North Indian,North Indian,0.815
+222,North Indian,North Indian,0.825
+223,North Indian,Fast Food,0.345
+224,American,Chinese,0.245
+225,Fast Food,Bakery,0.4187
+226,Fast Food,Cafe,0.375
+227,Finger Food,Drinks Only,0.26
+228,North Indian,Chinese,0.545
+229,Chinese,Chinese,0.29
+230,Chinese,Ice Cream,0.4928
+231,Fast Food,North Indian,0.705
+232,Sandwich,European,0.41
+233,Chinese,Beverages,0.2422
+234,Fast Food,Desserts,0.39
+235,North Indian,North Indian,0.7088
+236,Continental,Street Food,0.545
+237,Cafe,North Indian,0.6
+238,Beverages,Ice Cream,0.2071
+239,Chinese,Bakery,0.305
+240,Fast Food,Bakery,0.35
+241,North Indian,Street Food,0.5426
+242,North Indian,Afghani,0.6293
+243,Fast Food,Fast Food,0.66
+244,Beverages,Juices,0.3592
+245,North Indian,North Indian,0.5222
+246,Bakery,South Indian,0.2052
+247,World Cuisine,Kebab,0.495
+248,North Indian,North Indian,0.7517
+249,North Indian,North Indian,0.535
+250,Italian,Mughlai,0.235
+251,Fast Food,Ice Cream,0.45
+252,North Indian,North Indian,0.68
+253,Continental,North Indian,0.57
+254,Street Food,Continental,0.445
+255,American,Pizza,0.29
+256,North Indian,Mithai,0.5963
+257,North Indian,North Indian,0.47
+258,North Indian,Mithai,0.5286
+259,Cafe,Chinese,0.28
+260,BBQ,French,0.35
+261,Pizza,Burger,0.46
+262,Chinese,Chinese,0.6228
+263,North Indian,Fast Food,0.245
+264,Cafe,Continental,0.635
+265,Continental,North Indian,0.9032
+266,Chinese,Healthy Food,0.2933
+267,Cafe,Bakery,0.43
+268,Bakery,North Indian,0.6242
+269,North Indian,Cafe,0.3929
+270,Chinese,Desserts,0.4672
+271,Italian,North Indian,0.33
+272,North Indian,Desserts,0.7073
+273,Pizza,Coffee and Tea,0.46
+274,Bakery,Bakery,0.335
+275,Ice Cream,Mughlai,0.246
+276,North Indian,North Indian,0.68
+277,Chinese,Continental,0.345
+278,Mithai,Fast Food,0.4128
+279,North Indian,North Indian,0.615
+280,North Indian,North Indian,0.465
+281,Mughlai,North Indian,0.68
+282,Chinese,American,0.301
+283,Fast Food,North Eastern,0.3921
+284,Mexican,Chinese,0.61
+285,North Indian,Mithai,0.5231
+286,Chinese,North Indian,0.645
+287,Burger,Street Food,0.325
+288,Mughlai,Italian,0.53
+289,European,North Indian,0.425
+290,North Indian,North Indian,0.66
+291,Fast Food,South Indian,0.31
+292,North Indian,South Indian,0.29
+293,North Indian,North Indian,0.68
+294,North Indian,North Indian,0.365
+295,Chinese,Bakery,0.2294
+296,Japanese,North Indian,0.515
+297,Burger,North Indian,0.32
+298,North Indian,Burger,0.6633
+299,Fast Food,North Indian,0.5
+300,North Indian,Hyderabadi,0.3918
+301,North Indian,North Indian,0.495
+302,Cafe,North Indian,0.5019
+303,Pizza,Pizza,0.635
+304,Fast Food,North Eastern,0.3921
+305,Desserts,Desserts,0.195
+306,Fast Food,North Indian,0.495
+307,Street Food,Bakery,0.4081
+308,Bakery,Bakery,0.27
+309,Cafe,Gujarati,0.28
+310,North Indian,Assamese,0.4431
+311,Chinese,Ice Cream,0.28
+312,Chinese,French,0.275
+313,Lebanese,North Indian,0.4
+314,Seafood,North Indian,0.195
+315,North Indian,Pizza,0.2441
+316,Chinese,Chinese,0.32
+317,American,Hawaiian,0.59
+318,Cafe,North Indian,0.58
+319,Chinese,Mithai,0.585
+320,North Indian,North Indian,0.965
+321,Chinese,North Indian,0.26
+322,Raw Meats,Chinese,0.434
+323,Italian,North Indian,0.46
+324,North Indian,North Indian,0.2252
+325,Bakery,Chinese,0.56
+326,Chinese,North Indian,0.765
+327,Cafe,North Indian,0.3
+328,Continental,North Indian,0.3658
+329,South Indian,South Indian,0.635
+330,North Indian,North Indian,0.37
+331,Raw Meats,North Indian,0.6253
+332,North Indian,Mithai,0.1851
+333,Chinese,North Indian,0.9008
+334,North Indian,Arabian,0.59
+335,North Indian,Pizza,0.325
+336,North Indian,Chinese,0.32
+337,Pizza,South Indian,0.2052
+338,Fast Food,American,0.735
+339,North Indian,North Indian,0.31
+340,North Indian,Mithai,0.2454
+341,Cafe,Pizza,0.595
+342,North Indian,North Indian,0.6365
+343,North Indian,Cafe,0.605
+344,Continental,Italian,0.225
+345,Cafe,Chinese,0.38
+346,Seafood,Tibetan,0.3423
+347,Bakery,Ice Cream,0.1976
+348,North Indian,Street Food,0.353
+349,North Indian,Chinese,0.555
+350,Chinese,North Indian,0.515
+351,Pizza,Pizza,0.7437
+352,North Indian,North Indian,0.8902
+353,North Indian,Pizza,0.2441
+354,Fast Food,Chinese,0.4183
+355,Street Food,North Indian,0.605
+356,North Indian,North Indian,0.67
+357,Japanese,North Indian,0.265
+358,Chinese,Chinese,0.705
+359,Burger,Oriya,0.25
+360,Chinese,Cafe,0.395
+361,North Indian,North Indian,0.715
+362,Continental,North Indian,0.365
+363,Ice Cream,Kashmiri,0.2945
+364,North Indian,North Indian,0.435
+365,North Indian,Chinese,0.355
+366,Indian,Italian,0.215
+367,European,Italian,0.375
+368,North Indian,Tea,0.1975
+369,Cafe,Mexican,0.41
+370,North Indian,Awadhi,0.5439
+371,Pizza,North Indian,0.8666
+372,Spanish,Cafe,0.245
+373,North Indian,North Indian,0.6619
+374,Raw Meats,Chinese,0.3868
+375,Cafe,Continental,0.305
+376,European,North Indian,0.53
+377,North Indian,North Indian,0.79
+378,North Indian,Bakery,0.39
+379,North Indian,North Indian,0.8675
+380,Fast Food,Street Food,0.32
+381,North Indian,Mithai,0.1851
+382,North Indian,Healthy Food,0.2933
+383,North Indian,North Indian,0.458
+384,North Indian,Chinese,0.3868
+385,North Indian,North Indian,0.485
+386,North Indian,Nepalese,0.5551
+387,North Indian,Beverages,0.875
+388,North Indian,North Indian,0.57
+389,Street Food,Raw Meats,0.3271
+390,Burger,Mithai,0.2454
+391,Tea,Kashmiri,0.2945
+392,Cafe,Cafe,0.495
+393,North Indian,North Indian,0.28
+394,Italian,Chinese,0.27
+395,Chinese,Nepalese,0.5551
+396,Finger Food,Chinese,0.4
+397,Chinese,North Indian,0.205
+398,Street Food,Street Food,0.485
+399,Chinese,Hyderabadi,0.3918
+400,Chinese,Juices,0.3592
+401,Chinese,North Indian,0.4068
+402,North Indian,Italian,0.33
+403,Indian,British,0.205
+404,North Indian,Chinese,0.225
+405,Fast Food,Mithai,0.7101
+406,Fast Food,Beverages,0.5331
+407,North Indian,American,0.425
+408,American,American,0.335
+409,Fast Food,Fast Food,0.73
+410,Biryani,Mithai,0.2454
+411,Bakery,Mithai,0.57
+412,Chinese,North Indian,0.75
+413,Ice Cream,Mithai,0.2454
+414,Mithai,Street Food,0.8013
+415,North Indian,North Indian,0.815
+416,Street Food,Bakery,0.4
+417,Italian,Nepalese,0.5551
+418,Mughlai,Pizza,0.2441
+419,Mughlai,Chinese,0.1363
+420,Healthy Food,Mediterranean,0.365
+421,Bakery,Cafe,0.74
+422,Desserts,Cafe,0.34
+423,North Indian,Continental,0.52
+424,Fast Food,North Indian,0.555
+425,Modern Indian,North Indian,0.415
+426,Bakery,Bakery,0.3648
+427,Ice Cream,Mithai,0.7787
+428,American,North Indian,0.575
+429,Chinese,Nepalese,0.5551
+430,Rajasthani,North Indian,0.7
+431,Pizza,Pizza,0.89
+432,Bakery,North Indian,0.56
+433,Mughlai,North Indian,0.57
+434,Chinese,Continental,0.55
+435,American,North Indian,0.38
+436,North Indian,Mithai,0.7
+437,North Indian,Continental,0.36
+438,Goan,Cafe,0.31
+439,Street Food,North Indian,0.24
+440,Chinese,Bakery,0.49
+441,North Indian,North Indian,0.8563
+442,North Indian,North Indian,0.97
+443,Street Food,North Indian,0.775
+444,North Indian,North Indian,0.6272
+445,Cafe,Cafe,0.51
+446,Thai,American,0.39
+447,South Indian,South Indian,0.61
+448,Mughlai,Kashmiri,0.2945
+449,North Indian,North Indian,0.6453
+450,North Indian,North Indian,0.4358
+451,Fast Food,North Indian,0.61
+452,Chinese,North Indian,0.87
+453,North Indian,Cafe,0.745
+454,American,Asian,0.445
+455,Finger Food,Bakery,0.355
+456,Biryani,North Indian,0.6009
+457,Fast Food,Fast Food,0.45
+458,North Indian,Italian,0.365
+459,North Indian,North Indian,0.7661
+460,Mediterranean,North Indian,0.335
+461,Filipino,North Indian,0.545
+462,North Indian,North Indian,0.26
+463,North Indian,Kashmiri,0.2945
+464,Raw Meats,Cafe,0.245
+465,North Indian,Cafe,0.415
+466,Italian,North Indian,0.435
+467,Pizza,North Indian,0.565
+468,Healthy Food,Bakery,0.28
+469,North Indian,Cafe,0.885
+470,Chinese,Nepalese,0.5551
+471,Cafe,North Indian,0.295
+472,North Indian,North Indian,0.485
+473,Cafe,North Indian,0.535
+474,Italian,North Indian,0.27
+475,Fast Food,Ice Cream,0.5383
+476,North Indian,American,0.225
+477,Mughlai,Beverages,0.45
+478,Italian,Continental,0.33
+479,North Indian,North Indian,0.73
+480,Mediterranean,Italian,0.245
+481,North Indian,North Indian,0.5652
+482,Pizza,North Indian,0.285
+483,Bakery,Cafe,0.475
+484,Bakery,Street Food,0.605
+485,Healthy Food,Burger,0.325
+486,North Indian,Lebanese,0.5377
+487,North Indian,Mughlai,0.315
+488,Cafe,Bakery,0.405
+489,North Indian,Italian,0.57
+490,Chinese,North Indian,0.53
+491,Chinese,Chinese,0.315
+492,Asian,Chinese,0.175
+493,European,Continental,0.59
+494,Beverages,North Indian,0.48
+495,Chinese,Continental,0.265
+496,North Indian,North Indian,0.665
+497,North Indian,North Indian,0.395
+498,North Indian,North Indian,0.6428
+499,Ice Cream,Cafe,0.265
+500,North Indian,North Indian,0.845
+501,Beverages,Beverages,0.3697
+502,North Indian,North Indian,0.7827
+503,North Indian,North Indian,0.9655
+504,Fast Food,Beverages,0.305
+505,Italian,American,0.495
+506,Bakery,North Eastern,0.5324
+507,Burger,Fast Food,0.52
+508,Bakery,Chinese,0.6483
+509,Chinese,North Indian,0.59
+510,Fast Food,North Indian,0.425
+511,North Indian,Mithai,0.5119
+512,North Indian,Tibetan,0.2691
+513,Continental,Mughlai,0.26
+514,North Indian,North Indian,0.7401
+515,Street Food,Bakery,0.4729
+516,Bakery,Tibetan,0.3423
+517,Fast Food,Bakery,0.7274
+518,North Indian,North Indian,0.435
+519,Bakery,Bakery,0.445
+520,North Indian,North Indian,0.6908
+521,Burger,Mexican,0.155
+522,Sushi,Sunda,0.21
+523,Chinese,North Indian,0.69
+524,Pizza,Burger,0.325
+525,North Indian,Chinese,0.355
+526,North Indian,North Indian,0.935
+527,North Indian,Street Food,0.655
+528,Indian,Indian,0.36
+529,American,Asian,0.62
+530,Continental,North Indian,0.81
+531,Fast Food,Mithai,0.2454
+532,North Indian,Finger Food,0.215
+533,Finger Food,Finger Food,0.6031
+534,Chinese,Tea,0.1975
+535,Cafe,Continental,0.31
+536,Mughlai,North Indian,0.675
+537,Fast Food,Nepalese,0.5551
+538,Bakery,Beverages,0.4015
+539,South Indian,North Indian,0.77
+540,Bakery,Bakery,0.35
+541,North Indian,North Indian,0.4
+542,Mughlai,Mithai,0.5119
+543,Fast Food,North Indian,0.465
+544,North Indian,North Indian,0.975
+545,North Indian,North Indian,0.64
+546,Fast Food,Pizza,0.325
+547,Fast Food,Fast Food,0.255
+548,North Indian,Bakery,0.635
+549,Bakery,Fast Food,0.44
+550,Bakery,South Indian,0.2052
+551,Cafe,Desserts,0.45
+552,Italian,North Indian,0.555
+553,North Indian,Continental,0.28
+554,North Indian,North Indian,0.515
+555,Fast Food,North Indian,0.26
+556,North Indian,North Indian,0.6018
+557,Desserts,Mithai,0.2454
+558,Fast Food,Beverages,0.2422
+559,North Indian,North Indian,0.375
+560,Cafe,North Indian,0.8667
+561,Italian,American,0.21
+562,European,Asian,0.29
+563,North Indian,Pizza,0.225
+564,North Indian,Biryani,0.46
+565,North Indian,North Indian,0.39
+566,Mithai,Street Food,0.325
+567,Chinese,Chinese,0.1363
+568,Fast Food,American,0.695
+569,Chinese,Mithai,0.1851
+570,Chinese,North Indian,0.395
+571,South Indian,Bakery,0.325
+572,Mithai,Mithai,0.1851
+573,North Indian,Ice Cream,0.43
+574,Bakery,Desserts,0.335
+575,Bakery,Tea,0.1975
+576,Continental,North Indian,0.31
+577,Mithai,Mithai,0.2454
+578,Street Food,Mithai,0.47
+579,Biryani,North Indian,0.375
+580,Chinese,Lucknowi,0.5606
+581,Fast Food,Cafe,0.61
+582,Japanese,BBQ,0.33
+583,Chinese,North Indian,0.49
+584,North Indian,Pizza,0.505
+585,North Indian,North Indian,0.475
+586,Cafe,Cafe,0.5247
+587,Bakery,Bakery,0.215
+588,Mithai,North Indian,0.7545
+589,Cafe,Bakery,0.424
+590,Desserts,Chinese,0.245
+591,Restaurant Cafe,Restaurant Cafe,0.655
+592,Pizza,North Indian,0.83
+593,Ice Cream,Desserts,0.36
+594,North Indian,Bakery,0.66
+595,Fast Food,North Indian,0.27
+596,North Indian,Cafe,0.3191
+597,North Indian,North Indian,0.5172
+598,North Indian,North Indian,0.26
+599,Tibetan,Beverages,0.4121
+600,South Indian,North Indian,0.5202
+601,Continental,North Indian,0.6652
+602,Mithai,Mithai,0.8
+603,Continental,Japanese,0.325
+604,Pizza,Chinese,0.46
+605,Desserts,Desserts,0.36
+606,North Indian,Raw Meats,0.4079
+607,North Indian,North Indian,0.435
+608,North Indian,North Indian,0.525
+609,Mithai,North Indian,0.53
+610,Pizza,Japanese,0.52
+611,Fast Food,Chinese,0.425
+612,Chinese,North Indian,0.3124
+613,Mughlai,North Indian,0.465
+614,Street Food,North Indian,0.4352
+615,North Indian,Cafe,0.6161
+616,Chinese,Nepalese,0.5551
+617,Biryani,North Indian,0.5103
+618,Breakfast,American,0.355
+619,North Indian,South Indian,0.635
+620,Pakistani,Seafood,0.365
+621,South Indian,North Indian,0.4427
+622,Asian,American,0.605
+623,North Indian,Kashmiri,0.4809
+624,North Indian,North Indian,0.4989
+625,North Indian,Mithai,0.7155
+626,North Indian,Cafe,0.305
+627,Continental,Cafe,0.31
+628,Finger Food,North Indian,0.23
+629,North Indian,Chinese,0.4062
+630,Street Food,Mithai,0.4717
+631,Pizza,North Indian,0.5
+632,North Indian,Ice Cream,0.4062
+633,Desserts,Bar Food,0.35
+634,North Indian,North Indian,0.5504
+635,Bakery,Nepalese,0.5551
+636,North Indian,South Indian,0.2376
+637,Fast Food,South Indian,0.2052
+638,Steak,American,0.22
+639,Middle Eastern,North Indian,0.425
+640,Biryani,Fast Food,0.725
+641,Burger,Chinese,0.435
+642,Healthy Food,North Indian,0.8754
+643,North Indian,Ice Cream,0.5383
+644,North Indian,Raw Meats,0.3824
+645,American,North Indian,0.585
+646,North Indian,Mughlai,0.5272
+647,Mughlai,North Indian,0.76
+648,Raw Meats,North Indian,0.3
+649,Raw Meats,North Indian,0.5814
+650,North Indian,North Indian,0.745
+651,Chinese,North Indian,0.5006
+652,Brazilian,Brazilian,0.71
+653,North Indian,Ice Cream,0.405
+654,North Indian,Cafe,0.4073
+655,Mughlai,North Indian,0.48
+656,Bakery,North Indian,0.3536
+657,North Indian,North Indian,0.52
+658,Cafe,Cafe,0.62
+659,North Indian,Continental,0.355
+660,Chinese,Mithai,0.373
+661,North Indian,Fast Food,0.67
+662,North Indian,North Indian,0.7719
+663,North Indian,Bakery,0.555
+664,Pizza,Cafe,0.315
+665,Mithai,Mithai,0.36
+666,Fast Food,Burger,0.58
+667,Chinese,Thai,0.485
+668,North Indian,American,0.455
+669,North Indian,Afghani,0.6293
+670,Ice Cream,North Indian,0.505
+671,North Indian,Fast Food,0.2343
+672,American,North Indian,0.83
+673,Fast Food,Bakery,0.415
+674,North Indian,Continental,0.265
+675,North Indian,Chinese,0.39
+676,North Indian,North Indian,0.695
+677,Street Food,Juices,0.3592
+678,Fast Food,Bakery,0.4542
+679,Burger,Asian,0.64
+680,Caribbean,European,0.525
+681,North Indian,Lucknowi,0.5128
+682,Chinese,Chinese,0.4
+683,North Indian,North Indian,0.41
+684,Cafe,Fast Food,0.415
+685,Lucknowi,Ice Cream,0.5103
+686,North Indian,Cafe,0.49
+687,Indian,Italian,0.46
+688,Street Food,Mithai,0.373
+689,North Indian,Mithai,0.3209
+690,Italian,North Indian,0.285
+691,Mithai,Juices,0.3592
+692,North Indian,European,0.315
+693,Bakery,North Indian,0.375
+694,North Indian,North Indian,0.4
+695,South Indian,Bakery,0.4841
+696,Cafe,Cafe,0.8322
+697,Chinese,Fast Food,0.3184
+698,North Indian,Fast Food,0.385
+699,Mithai,North Indian,0.34
+700,Thai,International,0.355
+701,Mughlai,North Indian,0.9027
+702,Chinese,Cafe,0.7984
+703,American,American,0.605
+704,Bakery,Bakery,0.435
+705,North Indian,North Indian,0.885
+706,North Indian,Fast Food,0.63
+707,American,North Indian,0.5053
+708,South Indian,Raw Meats,0.8416
+709,Bakery,Cafe,0.365
+710,North Indian,Japanese,0.313
+711,North Indian,North Indian,0.515
+712,North Indian,North Indian,0.9009
+713,North Indian,Ice Cream,0.2071
+714,South Indian,Kashmiri,0.4809
+715,Mithai,Street Food,0.79
+716,North Indian,Pizza,0.58
+717,Fast Food,North Indian,0.415
+718,Mughlai,Nepalese,0.5551
+719,Cafe,Cafe,0.435
+720,Cafe,Cafe,0.7772
+721,South Indian,North Indian,0.415
+722,North Indian,Fast Food,0.32
+723,Raw Meats,North Indian,0.4582
+724,Bakery,Biryani,0.2885
+725,Bakery,Ice Cream,0.4593
+726,International,European,0.29
+727,North Indian,North Indian,0.435
+728,Bakery,Fast Food,0.39
+729,Ice Cream,Beverages,0.2422
+730,Chinese,Mithai,0.343
+731,Biryani,Juices,0.3592
+732,Asian,North Indian,0.475
+733,Bar Food,Arabian,0.29
+734,North Indian,North Indian,0.605
+735,Street Food,Tea,0.1975
+736,Mithai,Mithai,0.5644
+737,North Indian,Cafe,0.65
+738,Ice Cream,Fast Food,0.5036
+739,North Indian,North Indian,0.545
+740,American,BBQ,0.33
+741,Italian,North Indian,0.32
+742,Lebanese,Bakery,0.6082
+743,Chinese,Raw Meats,0.4532
+744,Chinese,Asian,0.365
+745,Bakery,North Indian,0.38
+746,North Indian,Lebanese,0.5377
+747,Chinese,North Indian,0.335
+748,Cafe,Fast Food,0.495
+749,North Indian,Pizza,0.4536
+750,Italian,Grill,0.395
+751,Street Food,Fast Food,0.475
+752,Street Food,Juices,0.3592
+753,Chinese,Cafe,0.5086
+754,North Indian,North Indian,0.415
+755,Bakery,American,0.3846
+756,North Indian,North Indian,0.785
+757,North Indian,North Indian,0.32
+758,North Indian,North Indian,0.79
+759,North Indian,Fast Food,0.349
+760,Bakery,Desserts,0.622
+761,North Indian,North Indian,0.305
+762,North Indian,Beverages,0.4015
+763,North Indian,Chinese,0.505
+764,American,Fast Food,0.39
+765,North Indian,Raw Meats,0.52
+766,Mughlai,North Eastern,0.3921
+767,Chinese,North Indian,0.565
+768,American,North Indian,0.5333
+769,North Indian,North Indian,0.8765
+770,North Indian,North Indian,0.56
+771,Pizza,American,0.495
+772,American,Mexican,0.325
+773,Street Food,Fast Food,0.635
+774,Chinese,North Indian,0.7623
+775,North Indian,Juices,0.3592
+776,South Indian,North Indian,0.515
+777,South Indian,Mithai,0.52
+778,Continental,Continental,0.285
+779,Desserts,South Indian,0.49
+780,Asian,North Indian,0.315
+781,North Indian,North Indian,0.935
+782,Chinese,Bakery,0.53
+783,Mughlai,Burger,0.29
+784,Bakery,North Indian,0.4166
+785,Street Food,South Indian,0.455
+786,Chinese,North Indian,0.65
+787,Desserts,Brazilian,0.52
+788,Fast Food,Street Food,0.3066
+789,North Indian,Chinese,0.48
+790,North Indian,North Indian,0.56
+791,North Indian,Fast Food,0.495
+792,Fast Food,North Eastern,0.5324
+793,Thai,Indian,0.315
+794,Continental,Continental,0.36
+795,North Indian,Juices,0.3592
+796,North Indian,Italian,0.77
+797,Chinese,Italian,0.49
+798,North Indian,American,0.385
+799,South Indian,Bakery,0.7613
+800,Mithai,Fast Food,0.4863
+801,Greek,Southern,0.57
+802,Fast Food,Ice Cream,0.4593
+803,Cafe,North Indian,0.505
+804,Mughlai,North Indian,0.605
+805,North Indian,Raw Meats,0.3271
+806,Mithai,Cafe,0.33
+807,Mexican,Cafe,0.51
+808,Japanese,Western,0.355
+809,North Indian,Nepalese,0.5551
+810,Cafe,Cafe,0.6
+811,North Indian,Italian,0.315
+812,Mughlai,Raw Meats,0.3753
+813,Biryani,Bakery,0.6618
+814,North Indian,North Indian,0.705
+815,Desserts,North Indian,0.655
+816,Fast Food,Cafe,0.54
+817,Continental,Continental,0.46
+818,Fast Food,South Indian,0.6
+819,Chinese,North Indian,0.365
+820,Cafe,North Indian,0.41
+821,Chinese,Desserts,0.45
+822,Indian,American,0.4
+823,Continental,North Indian,0.72
+824,Seafood,Seafood,0.33
+825,Cafe,Cafe,0.4073
+826,North Indian,Cafe,0.6894
+827,Chinese,Kashmiri,0.2945
+828,Ice Cream,Kashmiri,0.2945
+829,North Indian,Juices,0.3592
+830,North Indian,Healthy Food,0.37
+831,Bakery,Burger,0.3
+832,North Indian,Continental,0.28
+833,Mithai,Mithai,0.649
+834,Cafe,Mughlai,0.4599
+835,Fast Food,Nepalese,0.5551
+836,American,Fast Food,0.345
+837,Chinese,North Indian,0.551
+838,Pizza,Cafe,0.85
+839,Pizza,Pizza,0.935
+840,Bakery,Ice Cream,0.5103
+841,Cafe,Bakery,0.5913
+842,South Indian,Chinese,0.5878
+843,Mithai,North Indian,0.5954
+844,South Indian,Chinese,0.5639
+845,North Indian,North Indian,0.777
+846,Cafe,North Indian,0.29
+847,Awadhi,Tibetan,0.7651
+848,Beverages,Desserts,0.3817
+849,Chinese,American,0.26
+850,Cafe,Cafe,0.23
+851,Cafe,Cafe,0.26
+852,North Indian,North Indian,0.5432
+853,Chinese,North Indian,0.24
+854,Cafe,North Indian,0.575
+855,Fast Food,South Indian,0.515
+856,North Indian,North Indian,0.745
+857,Seafood,Continental,0.365
+858,Raw Meats,Raw Meats,0.8031
+859,Chinese,North Indian,0.82
+860,Biryani,Chinese,0.57
+861,North Indian,Burger,0.6633
+862,Chinese,North Indian,0.792
+863,Finger Food,North Indian,0.335
+864,Burger,North Indian,0.2
+865,North Indian,Ice Cream,0.685
+866,South Indian,Fast Food,0.475
+867,Mithai,Fast Food,0.2888
+868,Chinese,Nepalese,0.5551
+869,Chinese,North Indian,0.3704
+870,North Indian,North Indian,0.875
+871,Chinese,Nepalese,0.5551
+872,Cafe,North Indian,0.64
+873,Ice Cream,Mithai,0.39
+874,Bakery,Fast Food,0.45
+875,Chinese,Chinese,0.425
+876,North Indian,Raw Meats,0.3753
+877,Chinese,North Indian,0.665
+878,Ice Cream,Cafe,0.37
+879,Ice Cream,Fast Food,0.5036
+880,Chinese,North Indian,0.385
+881,North Indian,South Indian,0.3768
+882,Bakery,European,0.345
+883,Italian,Italian,0.675
+884,Cafe,Continental,0.39
+885,Cafe,Continental,0.23
+886,Chinese,Healthy Food,0.425
+887,Bakery,Tibetan,0.2691
+888,British,Thai,0.245
+889,South Indian,North Indian,0.38
+890,Bakery,Ice Cream,0.4082
+891,North Indian,Fast Food,0.445
+892,North Indian,North Indian,0.7007
+893,Mughlai,North Indian,0.8
+894,American,Biryani,0.45
+895,North Indian,Pizza,0.5087
+896,North Indian,Nepalese,0.5551
+897,North Indian,Pizza,0.8133
+898,North Indian,North Indian,0.465
+899,Modern Australian,Cafe,0.275
+900,North Indian,Tea,0.1975
+901,North Indian,North Indian,0.465
+902,Bakery,North Indian,0.7437
+903,Asian,Chinese,0.2771
+904,North Indian,Ice Cream,0.35
+905,North Indian,Finger Food,0.475
+906,Mughlai,Kashmiri,0.2945
+907,North Indian,North Indian,0.485
+908,North Indian,North Indian,0.7056
+909,Fast Food,Bakery,0.3783
+910,Maharashtrian,Cafe,0.56
+911,North Indian,Raw Meats,0.4373
+912,Chinese,North Indian,0.32
+913,Chinese,North Indian,0.6242
+914,North Indian,Bakery,0.5768
+915,Bakery,Bakery,0.45
+916,North Indian,North Indian,0.445
+917,Bar Food,American,0.145
+918,Healthy Food,Chinese,0.3809
+919,Bakery,Bakery,0.36
+920,Raw Meats,North Indian,0.61
+921,Chinese,North Indian,0.655
+922,Fast Food,South Indian,0.7098
+923,Continental,Chinese,0.585
+924,Ice Cream,Ice Cream,0.8449
+925,Continental,European,0.37
+926,Chinese,Healthy Food,0.3115
+927,Continental,Bakery,0.45
+928,North Indian,South Indian,0.295
+929,Bakery,North Indian,0.265
+930,North Indian,South Indian,0.385
+931,Tea,Tea,0.5498
+932,Raw Meats,Mithai,0.1851
+933,Cafe,North Indian,0.465
+934,Fast Food,Chinese,0.645
+935,North Indian,North Indian,0.495
+936,Bakery,Raw Meats,0.3847
+937,North Indian,Fast Food,0.455
+938,Chinese,North Indian,0.3053
+939,Finger Food,Finger Food,0.595
+940,North Indian,North Indian,0.4507
+941,Pizza,Pizza,0.77
+942,Mithai,North Eastern,0.5324
+943,American,Burger,0.3
+944,North Indian,Mughlai,0.3202
+945,North Indian,North Indian,0.485
+946,Cafe,Cafe,0.365
+947,North Indian,Burger,0.29
+948,American,Continental,0.405
+949,North Indian,North Indian,0.195
+950,Chinese,Pizza,0.585
+951,North Indian,Tibetan,0.3423
+952,Italian,North Indian,0.45
+953,Burger,Bakery,0.375
+954,Indian,Indian,0.51
+955,North Indian,Chinese,0.565
+956,Bakery,Mithai,0.48
+957,North Indian,Italian,0.38
+958,North Indian,Chinese,0.675
+959,North Indian,Burger,0.49
+960,Street Food,Mithai,0.418
+961,South Indian,North Indian,0.51
+962,North Indian,American,0.425
+963,South Indian,Raw Meats,0.7403
+964,Continental,Italian,0.505
+965,Bakery,North Indian,0.8801
+966,Continental,North Indian,0.2556
+967,Street Food,Desserts,0.375
+968,American,Italian,0.27
+969,Bakery,Nepalese,0.5551
+970,Bakery,Kashmiri,0.2945
+971,North Indian,Beverages,0.2422
+972,Beverages,Chinese,0.6483
+973,Brazilian,Brazilian,0.685
+974,Beverages,Ice Cream,0.2781
+975,Raw Meats,South Indian,0.4529
+976,Fast Food,Fast Food,0.32
+977,Bakery,Lucknowi,0.5128
+978,Continental,North Indian,0.51
+979,Lebanese,Cafe,0.34
+980,North Indian,North Indian,0.81
+981,Mithai,Juices,0.3592
+982,North Indian,South Indian,0.22
+983,Ice Cream,Fast Food,0.36
+984,South Indian,Fast Food,0.18
+985,Italian,Mexican,0.395
+986,Cafe,Cafe,0.83
+987,North Indian,Bakery,0.36
+988,American,North Indian,0.42
+989,Fast Food,Bakery,0.4631
+990,Cafe,Continental,0.645
+991,Desserts,Mughlai,0.35
+992,North Indian,North Indian,0.595
+993,Japanese,North Indian,0.63
+994,Lebanese,North Indian,0.675
+995,North Indian,North Indian,0.575
+996,Fast Food,Juices,0.3592
+997,North Indian,North Indian,0.275
+998,Bakery,Cafe,0.455
+999,Continental,North Indian,0.265
+1000,Pizza,American,0.625
+1001,North Indian,Italian,0.29
+1002,Cafe,Chinese,0.35
+1003,Burger,Chinese,0.605
+1004,North Indian,North Indian,0.205
+1005,Desserts,Bakery,0.4542
+1006,Finger Food,North Indian,0.82
+1007,Continental,North Indian,0.775
+1008,French,British,0.125
+1009,Burger,North Indian,0.51
+1010,North Indian,North Indian,0.495
+1011,South Indian,Chinese,0.39
+1012,Chinese,Kashmiri,0.2945
+1013,North Indian,North Indian,0.8488
+1014,Breakfast,Seafood,0.44
+1015,North Indian,North Indian,0.58
+1016,North Indian,Mithai,0.3209
+1017,North Indian,Juices,0.3592
+1018,Mithai,Bakery,0.2
+1019,Fast Food,Mithai,0.17
+1020,North Indian,North Indian,0.485
+1021,Cafe,Bakery,0.235
+1022,Biryani,Mithai,0.1851
+1023,North Indian,Ice Cream,0.1976
+1024,North Indian,Raw Meats,0.3847
+1025,Fast Food,South Indian,0.2052
+1026,European,Italian,0.4898
+1027,North Indian,American,0.665
+1028,Biryani,Street Food,0.3449
+1029,North Indian,Chinese,0.2686
+1030,Chinese,Indian,0.265
+1031,Chinese,Pizza,0.1901
+1032,North Indian,North Indian,0.575
+1033,Bakery,North Indian,0.66
+1034,American,Breakfast,0.395
+1035,North Indian,North Indian,0.741
+1036,North Indian,Desserts,0.61
+1037,North Indian,North Indian,0.73
+1038,North Indian,North Indian,0.51
+1039,North Indian,North Indian,0.4626
+1040,Mughlai,Chinese,0.5639
+1041,Pizza,Pizza,0.8929
+1042,North Indian,North Indian,0.58
+1043,Mughlai,Chinese,0.6944
+1044,Bakery,Tibetan,0.2691
+1045,Finger Food,Continental,0.595
+1046,North Indian,Chinese,0.255
+1047,North Indian,North Indian,0.235
+1048,South Indian,Sushi,0.285
+1049,Italian,BBQ,0.41
+1050,North Indian,Pizza,0.1901
+1051,Fast Food,Pizza,0.2441
+1052,Cafe,Burger,0.195
+1053,North Indian,North Indian,0.3006
+1054,Cafe,Continental,0.325
+1055,North Indian,North Indian,0.9429
+1056,North Indian,Beverages,0.4015
+1057,Italian,Italian,0.41
+1058,North Indian,Ice Cream,0.57
+1059,Desserts,South Indian,0.5494
+1060,Fast Food,North Indian,0.565
+1061,North Indian,North Indian,0.725
+1062,Cafe,North Indian,0.7725
+1063,Continental,Italian,0.5
+1064,Beverages,North Indian,0.2668
+1065,Italian,European,0.36
+1066,Kerala,Kerala,0.42
+1067,Kerala,Cafe,0.26
+1068,Street Food,Street Food,0.5827
+1069,Ice Cream,Street Food,0.61
+1070,Chinese,Naga,0.5393
+1071,Mithai,Mithai,0.6672
+1072,Biryani,Ice Cream,0.4082
+1073,Fast Food,Cafe,0.505
+1074,Italian,North Indian,0.58
+1075,North Indian,Chinese,0.275
+1076,North Indian,North Indian,0.39
+1077,Kebab,Kebab,0.875
+1078,Bakery,North Indian,0.545
+1079,North Indian,Juices,0.3592
+1080,Italian,Burger,0.66
+1081,Cafe,Cafe,0.345
+1082,Chinese,South Indian,0.695
+1083,Cafe,Cafe,0.67
+1084,North Indian,Chinese,0.52
+1085,North Indian,Pizza,0.465
+1086,Fast Food,North Indian,0.5954
+1087,Street Food,Mithai,0.4495
+1088,North Indian,Cafe,0.5428
+1089,Biryani,North Indian,0.66
+1090,Pizza,Pizza,0.39
+1091,Tibetan,Ice Cream,0.2781
+1092,North Indian,North Indian,0.76
+1093,Modern Indian,North Indian,0.615
+1094,North Indian,Burger,0.5581
+1095,Italian,Caribbean,0.39
+1096,North Indian,Continental,0.385
+1097,North Indian,North Indian,0.63
+1098,North Indian,Hyderabadi,0.3918
+1099,North Indian,Modern Indian,0.195
+1100,North Indian,Cafe,0.685
+1101,Chinese,North Indian,0.6115
+1102,Bengali,Mithai,0.1851
+1103,North Indian,American,0.22
+1104,Street Food,Mithai,0.37
+1105,Chinese,Chinese,0.1363
+1106,Chinese,Chinese,0.5567
+1107,Fast Food,Fast Food,0.72
+1108,Fast Food,Fast Food,0.3159
+1109,Seafood,North Indian,0.345
+1110,North Indian,Raw Meats,0.33
+1111,North Indian,Biryani,0.5536
+1112,Mithai,Bakery,0.66
+1113,Mithai,Beverages,0.7748
+1114,Breakfast,American,0.195
+1115,North Indian,North Indian,0.795
+1116,North Indian,Pizza,0.9092
+1117,Assamese,North Indian,0.86
+1118,Chinese,North Indian,0.4913
+1119,South Indian,Fast Food,0.4531
+1120,Beverages,Gujarati,0.18
+1121,Chinese,Chinese,0.5001
+1122,Thai,Continental,0.245
+1123,North Indian,American,0.34
+1124,Finger Food,North Indian,0.4
+1125,Raw Meats,Pizza,0.1901
+1126,Continental,Continental,0.37
+1127,Biryani,Kashmiri,0.2945
+1128,North Indian,North Indian,0.74
+1129,Chinese,Tibetan,0.2691
+1130,South Indian,Bakery,0.49
+1131,Fast Food,Juices,0.3592
+1132,North Indian,Bengali,0.195
+1133,Cafe,North Indian,0.52
+1134,North Indian,North Indian,0.635
+1135,Mughlai,Tibetan,0.2691
+1136,North Indian,Ice Cream,0.3831
+1137,North Indian,South Indian,0.2052
+1138,Contemporary,Indian,0.3
+1139,North Indian,Hyderabadi,0.3918
+1140,Chinese,Beverages,0.27
+1141,Bakery,Mithai,0.435
+1142,Bakery,Juices,0.5348
+1143,Fast Food,Fast Food,0.526
+1144,Chinese,Raw Meats,0.4339
+1145,Ice Cream,Mithai,0.5815
+1146,Tea,North Indian,0.67
+1147,North Indian,Lebanese,0.5377
+1148,Bakery,North Indian,0.6479
+1149,Fast Food,Modern Indian,0.425
+1150,Mughlai,Cafe,0.345
+1151,South Indian,Mithai,0.3341
+1152,Japanese,American,0.435
+1153,North Indian,North Indian,0.7286
+1154,Pizza,Cafe,0.649
+1155,Chinese,North Indian,0.3101
+1156,Fast Food,North Indian,0.3034
+1157,Cafe,North Indian,0.445
+1158,Bakery,Fast Food,0.38
+1159,Chinese,Raw Meats,0.485
+1160,North Indian,North Indian,0.41
+1161,Fast Food,Fast Food,0.5403
+1162,Fast Food,Bakery,0.6229
+1163,Fast Food,American,0.245
+1164,Bakery,Biryani,0.5074
+1165,North Indian,Chinese,0.315
+1166,Cafe,North Indian,0.185
+1167,Cafe,Tibetan,0.2691
+1168,Chinese,Kerala,0.37
+1169,Chinese,Fast Food,0.3915
+1170,North Indian,North Indian,0.6423
+1171,Italian,North Indian,0.305
+1172,BBQ,Latin American,0.455
+1173,South Indian,North Indian,0.435
+1174,Pizza,Pizza,0.535
+1175,North Indian,North Indian,0.445
+1176,Fast Food,Desserts,0.465
+1177,Chinese,Tibetan,0.2691
+1178,Cafe,Chinese,0.51
+1179,North Indian,Mughlai,0.61
+1180,Fast Food,Burger,0.3575
+1181,Pizza,North Indian,0.31
+1182,Beverages,Mithai,0.41
+1183,Fast Food,Tea,0.1975
+1184,Bakery,Bakery,0.34
+1185,Ice Cream,Nepalese,0.5551
+1186,Mithai,Bakery,0.2782
+1187,North Indian,South Indian,0.34
+1188,North Indian,North Indian,0.44
+1189,Fast Food,Fast Food,0.53
+1190,North Indian,Fast Food,0.5779
+1191,Naga,North Indian,0.41
+1192,North Indian,North Indian,0.5253
+1193,North Indian,Ice Cream,0.5339
+1194,Bihari,Cafe,0.24
+1195,Bakery,Chinese,0.625
+1196,Burger,Cafe,0.335
+1197,North Indian,Bakery,0.215
+1198,Chinese,Pizza,0.2441
+1199,North Indian,Continental,0.595
+1200,American,Fast Food,0.315
+1201,Mithai,Street Food,0.595
+1202,Italian,Italian,0.605
+1203,Continental,North Indian,0.375
+1204,North Indian,Lucknowi,0.5606
+1205,Mughlai,North Indian,0.535
+1206,Mughlai,North Indian,0.683
+1207,Fast Food,South Indian,0.6372
+1208,North Indian,Cafe,0.685
+1209,Desserts,North Indian,0.395
+1210,Finger Food,North Indian,0.4451
+1211,Mithai,North Indian,0.9001
+1212,American,Brazilian,0.32
+1213,American,Burger,0.445
+1214,Mithai,Street Food,0.745
+1215,Southern,BBQ,0.425
+1216,North Indian,Cafe,0.8234
+1217,American,North Indian,0.545
+1218,South Indian,Cafe,0.345
+1219,Cafe,North Indian,0.575
+1220,North Indian,North Indian,0.4851
+1221,Bakery,Nepalese,0.5551
+1222,North Indian,North Indian,0.63
+1223,Street Food,North Indian,0.6784
+1224,North Indian,Italian,0.25
+1225,Chinese,American,0.37
+1226,Bakery,Street Food,0.525
+1227,Bakery,Biryani,0.4149
+1228,Fast Food,North Indian,0.24
+1229,North Indian,South Indian,0.49
+1230,Cafe,North Indian,0.34
+1231,Desserts,Juices,0.4296
+1232,Chinese,Italian,0.3474
+1233,Bakery,Bakery,0.24
+1234,North Indian,Pizza,0.58
+1235,Biryani,Tea,0.1975
+1236,Pizza,Chinese,0.1363
+1237,North Indian,North Indian,0.485
+1238,North Indian,Chinese,0.4172
+1239,Fast Food,Mithai,0.3209
+1240,Bakery,South Indian,0.3771
+1241,Bakery,Street Food,0.44
+1242,Burger,Bakery,0.685
+1243,North Indian,North Indian,0.5116
+1244,North Indian,North Indian,0.535
+1245,North Indian,Cafe,0.325
+1246,North Indian,Continental,0.4
+1247,European,North Indian,0.72
+1248,South Indian,North Indian,0.54
+1249,Cafe,Cafe,0.565
+1250,Turkish,Pizza,0.52
+1251,Mithai,Beverages,0.8639
+1252,Fast Food,Ice Cream,0.365
+1253,Desserts,Fast Food,0.3334
+1254,Desserts,Bakery,0.47
+1255,Cafe,Fast Food,0.485
+1256,Kerala,Bakery,0.77
+1257,Fast Food,Hyderabadi,0.3918
+1258,Cafe,Biryani,0.4149
+1259,European,Thai,0.235
+1260,Kebab,Kebab,0.76
+1261,Cafe,Cafe,0.34
+1262,Pizza,Cafe,0.375
+1263,North Indian,Tea,0.1975
+1264,Chinese,North Indian,0.615
+1265,North Indian,Mithai,0.53
+1266,North Indian,Juices,0.3592
+1267,North Indian,Fast Food,0.33
+1268,Chinese,North Indian,0.515
+1269,Mithai,Mithai,0.7284
+1270,Cafe,Cafe,0.205
+1271,Chinese,North Indian,0.4988
+1272,American,North Indian,0.4664
+1273,Mediterranean,North Indian,0.29
+1274,North Indian,North Indian,0.8461
+1275,North Indian,Cafe,0.245
+1276,Cafe,Cafe,0.655
+1277,Fast Food,Fast Food,0.7
+1278,North Indian,Chinese,0.51
+1279,North Indian,North Indian,0.585
+1280,North Indian,Nepalese,0.5551
+1281,South Indian,Bakery,0.49
+1282,North Indian,North Indian,0.5916
+1283,North Indian,Raw Meats,0.4894
+1284,North Indian,North Indian,0.595
+1285,Mithai,Juices,0.3592
+1286,North Indian,North Indian,0.645
+1287,North Indian,South Indian,0.5349
+1288,North Indian,Chinese,0.405
+1289,Continental,North Indian,0.38
+1290,North Indian,North Indian,0.53
+1291,Mithai,Mithai,0.6672
+1292,Ice Cream,North Indian,0.525
+1293,Biryani,North Indian,0.405
+1294,Parsi,North Indian,0.515
+1295,North Indian,Chinese,0.325
+1296,North Indian,Mughlai,0.625
+1297,Bengali,North Indian,0.32
+1298,Beverages,Raw Meats,0.4373
+1299,Cafe,Cafe,0.504
+1300,Fast Food,Bakery,0.6329
+1301,Fast Food,Fast Food,0.2343
+1302,Cafe,Mughlai,0.235
+1303,Mughlai,Fast Food,0.28
+1304,Chinese,Raw Meats,0.5383
+1305,South Indian,Mithai,0.2239
+1306,North Indian,North Indian,0.7038
+1307,Cafe,Finger Food,0.31
+1308,Bakery,Fast Food,0.7
+1309,Fast Food,Mughlai,0.4599
+1310,North Indian,North Indian,0.9027
+1311,Mithai,Biryani,0.2297
+1312,Continental,North Indian,0.765
+1313,North Indian,North Indian,0.4582
+1314,Fast Food,Juices,0.3592
+1315,North Indian,North Indian,0.525
+1316,North Indian,Italian,0.3775
+1317,Sushi,Indian,0.335
+1318,American,American,0.32
+1319,Fast Food,Fast Food,0.3096
+1320,Steak,Kebab,0.38
+1321,American,North Indian,0.79
+1322,Cafe,Chinese,0.3869
+1323,Indian,Indian,0.61
+1324,Italian,North Indian,0.46
+1325,BBQ,American,0.405
+1326,Street Food,Mithai,0.305
+1327,Fast Food,Mithai,0.2239
+1328,Bakery,Tibetan,0.3423
+1329,Indian,Italian,0.36
+1330,Biryani,Healthy Food,0.325
+1331,South Indian,Italian,0.455
+1332,Cafe,Ice Cream,0.575
+1333,North Indian,Mithai,0.2239
+1334,Chinese,North Indian,0.5752
+1335,International,Italian,0.395
+1336,Juices,North Indian,0.61
+1337,Italian,Chinese,0.455
+1338,Japanese,Italian,0.325
+1339,Japanese,French,0.3
+1340,North Indian,South Indian,0.2052
+1341,Cafe,Continental,0.135
+1342,North Indian,North Indian,0.2779
+1343,Bakery,Bakery,0.6082
+1344,Mithai,Chinese,0.5346
+1345,Chinese,Pizza,0.645
+1346,Mithai,Mithai,0.4495
+1347,Bakery,Fast Food,0.565
+1348,Cafe,North Indian,0.52
+1349,North Indian,Ice Cream,0.4903
+1350,Street Food,Mithai,0.3209
+1351,Street Food,North Indian,0.265
+1352,Fast Food,South Indian,0.2052
+1353,Fast Food,Mughlai,0.4599
+1354,North Indian,Bakery,0.52
+1355,Fast Food,Fast Food,0.37
+1356,North Indian,North Indian,0.56
+1357,Desserts,Kashmiri,0.2945
+1358,North Indian,North Indian,0.75
+1359,Fast Food,Mithai,0.53
+1360,Mughlai,Cafe,0.605
+1361,Fast Food,Ice Cream,0.4082
+1362,American,Fast Food,0.71
+1363,Italian,Italian,0.475
+1364,Italian,Mughlai,0.465
+1365,Burger,Ice Cream,0.66
+1366,Cafe,Biryani,0.4149
+1367,Bakery,Beverages,0.3697
+1368,Cafe,North Indian,0.3
+1369,South Indian,Bakery,0.5673
+1370,North Indian,Fast Food,0.5086
+1371,Japanese,American,0.345
+1372,North Indian,North Indian,0.6
+1373,Fast Food,Mughlai,0.637
+1374,North Indian,Mithai,0.2592
+1375,Cafe,Cafe,0.59
+1376,Kashmiri,Pizza,0.37
+1377,North Indian,North Indian,0.26
+1378,North Indian,North Indian,0.31
+1379,North Indian,Mithai,0.2815
+1380,North Indian,North Indian,0.5869
+1381,Fast Food,North Indian,0.725
+1382,Street Food,Mithai,0.1851
+1383,Ice Cream,Tea,0.3
+1384,European,South Indian,0.21
+1385,Bakery,Tibetan,0.3423
+1386,North Indian,Mithai,0.2454
+1387,North Indian,North Indian,0.8902
+1388,Fast Food,Beverages,0.4015
+1389,Mithai,Mithai,0.1851
+1390,Indian,Mexican,0.12
+1391,Burger,Cafe,0.395
+1392,North Indian,Chinese,0.68
+1393,North Indian,North Indian,0.69
+1394,Street Food,Mithai,0.2454
+1395,South Indian,Biryani,0.2885
+1396,North Indian,North Indian,0.475
+1397,Tibetan,North Indian,0.2992
+1398,Biryani,Bakery,0.325
+1399,Street Food,Raw Meats,0.4489
+1400,Asian,North Indian,0.375
+1401,Bakery,Fast Food,0.45
+1402,Continental,North Indian,0.52
+1403,Cafe,Kebab,0.75
+1404,Fast Food,Cafe,0.355
+1405,American,German,0.425
+1406,North Indian,Mithai,0.2454
+1407,Continental,Pizza,0.36
+1408,North Indian,Mithai,0.373
+1409,North Indian,North Indian,0.6
+1410,Chinese,North Indian,0.5167
+1411,Ice Cream,Ice Cream,0.6087
+1412,North Indian,Raw Meats,0.4339
+1413,Fast Food,Street Food,0.665
+1414,Chinese,North Indian,0.885
+1415,North Indian,North Indian,0.36
+1416,Fast Food,American,0.49
+1417,Cafe,Cafe,0.45
+1418,North Indian,North Indian,0.485
+1419,Mexican,North Indian,0.415
+1420,North Indian,Chinese,0.1363
+1421,Pizza,North Indian,0.24
+1422,North Indian,North Indian,0.7759
+1423,Fast Food,Mithai,0.5435
+1424,Cafe,Fast Food,0.475
+1425,Cafe,Kerala,0.22
+1426,Lebanese,Chinese,0.1363
+1427,Asian,European,0.64
+1428,Fast Food,North Indian,0.4612
+1429,Italian,Cafe,0.465
+1430,Raw Meats,North Indian,0.7903
+1431,North Indian,North Indian,0.5714
+1432,Italian,North Indian,0.63
+1433,South Indian,Raw Meats,0.4079
+1434,South Indian,Mithai,0.2454
+1435,North Indian,North Indian,0.4
+1436,Chinese,Chinese,0.535
+1437,Bakery,Cafe,0.4371
+1438,Burger,Indian,0.225
+1439,Desserts,Tibetan,0.3423
+1440,Mithai,North Indian,0.2852
+1441,Mithai,Juices,0.3592
+1442,North Indian,North Indian,0.3524
+1443,Pizza,Pizza,0.83
+1444,North Indian,Nepalese,0.5551
+1445,Beverages,North Indian,0.4582
+1446,North Indian,North Indian,0.4704
+1447,Mexican,Coffee and Tea,0.265
+1448,Bakery,Ice Cream,0.2179
+1449,North Indian,North Eastern,0.3921
+1450,Fast Food,North Indian,0.34
+1451,Desserts,Mithai,0.2454
+1452,American,Asian,0.4848
+1453,Fast Food,Beverages,0.5384
+1454,American,Bakery,0.3
+1455,North Indian,North Indian,0.3202
+1456,Mithai,Mithai,0.3209
+1457,North Indian,Tibetan,0.2691
+1458,Healthy Food,Italian,0.555
+1459,North Indian,North Indian,0.425
+1460,North Indian,Ice Cream,0.4082
+1461,Chinese,BBQ,0.45
+1462,Japanese,Italian,0.35
+1463,North Indian,Chinese,0.72
+1464,North Indian,Ice Cream,0.385
+1465,Bakery,North Indian,0.3276
+1466,Coffee and Tea,American,0.185
+1467,American,American,0.505
+1468,North Indian,Lucknowi,0.5606
+1469,Cafe,Bakery,0.46
+1470,Chinese,North Indian,0.74
+1471,Seafood,North Indian,0.21
+1472,Italian,Lucknowi,0.5606
+1473,Mughlai,Burger,0.29
+1474,Fast Food,Mithai,0.4495
+1475,Cafe,Cafe,0.365
+1476,Chinese,Cafe,0.61
+1477,South Indian,Tea,0.1975
+1478,Bengali,Mughlai,0.545
+1479,Cafe,North Indian,0.525
+1480,American,Mexican,0.49
+1481,Fast Food,Beverages,0.2422
+1482,Street Food,Ice Cream,0.2808
+1483,North Indian,North Indian,0.6
+1484,Biryani,Mithai,0.1851
+1485,American,New American,0.31
+1486,North Indian,Ice Cream,0.2781
+1487,North Indian,North Indian,0.9076
+1488,Fast Food,Bakery,0.54
+1489,North Indian,American,0.6308
+1490,North Indian,Chinese,0.1363
+1491,North Indian,North Indian,0.94
+1492,Finger Food,North Indian,0.185
+1493,North Indian,Beverages,0.2422
+1494,Chinese,Raw Meats,0.3753
+1495,North Indian,North Indian,0.8161
+1496,Mughlai,North Eastern,0.3921
+1497,Chinese,North Indian,0.301
+1498,Desserts,Beverages,0.385
+1499,Cafe,North Indian,0.8649
+1500,Chinese,Mughlai,0.33
+1501,Street Food,North Indian,0.6
+1502,Continental,North Indian,0.57
+1503,Chinese,Pizza,0.1901
+1504,Fast Food,Burger,0.565
+1505,North Indian,South Indian,0.2052
+1506,Cafe,Cafe,0.7415
+1507,Bakery,Biryani,0.2885
+1508,Bakery,Bakery,0.515
+1509,Mughlai,Chinese,0.1363
+1510,Chinese,Bakery,0.325
+1511,Fast Food,Tibetan,0.3423
+1512,North Indian,Continental,0.355
+1513,Chinese,North Indian,0.35
+1514,Indian,Thai,0.32
+1515,North Indian,Chinese,0.5155
+1516,North Indian,North Indian,0.43
+1517,Mithai,Fast Food,0.575
+1518,Ice Cream,Ice Cream,0.575
+1519,Japanese,Greek,0.31
+1520,North Indian,Healthy Food,0.3115
+1521,Chinese,Cafe,0.665
+1522,North Indian,Tea,0.1975
+1523,Fast Food,Ice Cream,0.577
+1524,Pizza,North Indian,0.4547
+1525,North Indian,North Indian,0.635
+1526,Cafe,Cafe,0.6831
+1527,South Indian,North Indian,0.51
+1528,Fast Food,Ice Cream,0.53
+1529,North Indian,Italian,0.355
+1530,Ice Cream,Kashmiri,0.4809
+1531,Mexican,American,0.66
+1532,North Indian,South Indian,0.5577
+1533,Mithai,Tibetan,0.3423
+1534,North Indian,Chinese,0.1363
+1535,Pizza,Cafe,0.37
+1536,Chinese,Italian,0.3
+1537,Cafe,Cafe,0.625
+1538,Street Food,Mithai,0.2454
+1539,Cafe,Cafe,0.415
+1540,North Indian,Fast Food,0.54
+1541,Fast Food,North Indian,0.385
+1542,Raw Meats,Fast Food,0.3615
+1543,North Indian,North Indian,0.715
+1544,North Indian,Biryani,0.2885
+1545,North Indian,North Indian,0.28
+1546,Mithai,Mithai,0.4495
+1547,South Indian,North Indian,0.7404
+1548,Street Food,Mithai,0.295
+1549,Ice Cream,North Indian,0.5
+1550,Mughlai,Nepalese,0.5551
+1551,Mughlai,North Indian,0.335
+1552,North Indian,North Indian,0.375
+1553,Bakery,Burger,0.595
+1554,North Indian,North Indian,0.38
+1555,Pizza,Italian,0.41
+1556,North Indian,North Indian,0.375
+1557,Biryani,Mithai,0.1851
+1558,North Indian,Fast Food,0.4366
+1559,North Indian,Afghani,0.6293
+1560,Bakery,Cafe,0.535
+1561,Cafe,Cafe,0.26
+1562,North Indian,North Indian,0.82
+1563,Japanese,North Indian,0.29
+1564,Chinese,American,0.62
+1565,Bakery,North Indian,0.23
+1566,North Indian,North Indian,0.865
+1567,Bakery,Bakery,0.315
+1568,North Indian,North Indian,0.375
+1569,Mediterranean,North Indian,0.8799
+1570,Healthy Food,Continental,0.3569
+1571,American,American,0.65
+1572,Desserts,Fast Food,0.4782
+1573,Hyderabadi,Chinese,0.755
+1574,American,Fast Food,0.325
+1575,Mithai,Mithai,0.1851
+1576,Pizza,North Indian,0.455
+1577,Beverages,Mithai,0.1851
+1578,Asian,Continental,0.205
+1579,Afghani,North Indian,0.5007
+1580,Cafe,Italian,0.26
+1581,North Indian,Beverages,0.2422
+1582,North Indian,Pizza,0.27
+1583,North Indian,Fast Food,0.455
+1584,Raw Meats,North Indian,0.425
+1585,Bakery,Raw Meats,0.315
+1586,Mughlai,North Indian,0.5954
+1587,Bakery,Juices,0.5348
+1588,North Indian,North Indian,0.405
+1589,South Indian,North Indian,0.5
+1590,Desserts,Bakery,0.5
+1591,American,North Indian,0.36
+1592,Continental,North Indian,0.685
+1593,North Indian,Street Food,0.5426
+1594,Mughlai,North Indian,0.715
+1595,Beverages,Mughlai,0.6252
+1596,Healthy Food,Cafe,0.21
+1597,Pizza,Pizza,0.705
+1598,North Indian,Chinese,0.455
+1599,Vietnamese,Mexican,0.365
+1600,Mexican,North Indian,0.2752
+1601,Fast Food,Fast Food,0.33
+1602,North Indian,North Indian,0.435
+1603,Bakery,Nepalese,0.5551
+1604,Pakistani,Indian,0.445
+1605,South Indian,Tea,0.1975
+1606,Pizza,Cafe,0.33
+1607,North Indian,Cafe,0.255
+1608,North Indian,North Indian,0.92
+1609,Cafe,Cafe,0.48
+1610,BBQ,American,0.4
+1611,Cafe,North Indian,0.255
+1612,North Indian,Tibetan,0.3423
+1613,Bakery,Desserts,0.3227
+1614,North Indian,North Indian,0.76
+1615,Street Food,Tibetan,0.3423
+1616,Chinese,Beverages,0.6414
+1617,Bakery,Ice Cream,0.4082
+1618,Bakery,Bakery,0.415
+1619,North Indian,Nepalese,0.5551
+1620,North Indian,North Indian,0.75
+1621,American,Italian,0.495
+1622,Bakery,Raw Meats,0.195
+1623,North Indian,North Indian,0.81
+1624,Pizza,North Indian,0.45
+1625,International,American,0.355
+1626,Street Food,Mithai,0.1851
+1627,Cafe,Cafe,0.4774
+1628,Chinese,Finger Food,0.31
+1629,North Indian,Juices,0.3592
+1630,Chinese,Bakery,0.615
+1631,Finger Food,Finger Food,0.395
+1632,Cafe,North Indian,0.44
+1633,North Indian,North Indian,0.646
+1634,Chinese,North Indian,0.64
+1635,North Indian,North Indian,0.92
+1636,Fast Food,North Indian,0.74
+1637,North Indian,Beverages,0.2422
+1638,Burger,North Indian,0.2979
+1639,Chinese,North Indian,0.7051
+1640,South Indian,Burger,0.3575
+1641,Chinese,Fast Food,0.6354
+1642,Chinese,Italian,0.34
+1643,Fast Food,Fast Food,0.275
+1644,North Indian,North Indian,0.725
+1645,North Indian,Mithai,0.2239
+1646,Desserts,Mithai,0.535
+1647,Bakery,North Indian,0.535
+1648,North Indian,North Indian,0.865
+1649,Biryani,Juices,0.4296
+1650,Bakery,Mithai,0.635
+1651,North Indian,Chinese,0.675
+1652,Bakery,Cafe,0.5767
+1653,South Indian,Cafe,0.29
+1654,North Indian,Italian,0.72
+1655,North Indian,Chinese,0.36
+1656,British,Italian,0.18
+1657,North Indian,North Indian,0.37
+1658,Mexican,North Indian,0.355
+1659,South Indian,North Indian,0.7039
+1660,North Indian,North Indian,0.445
+1661,North Indian,North Indian,0.73
+1662,North Indian,North Indian,0.59
+1663,American,North Indian,0.765
+1664,Raw Meats,Bakery,0.32
+1665,Fast Food,Tea,0.1975
+1666,Street Food,Chinese,0.24
+1667,Continental,North Indian,0.33
+1668,Latin American,American,0.27
+1669,European,Italian,0.52
+1670,Asian,North Indian,0.687
+1671,Pizza,North Indian,0.305
+1672,North Indian,North Indian,0.495
+1673,North Indian,North Indian,0.695
+1674,Pizza,Fast Food,0.5779
+1675,Bakery,Beverages,0.37
+1676,Italian,Seafood,0.39
+1677,North Indian,North Indian,0.7745
+1678,North Indian,Street Food,0.63
+1679,North Indian,Cafe,0.56
+1680,North Indian,Chinese,0.31
+1681,North Indian,North Indian,0.465
+1682,North Indian,Fast Food,0.55
+1683,North Indian,North Indian,0.425
+1684,Italian,Breakfast,0.325
+1685,Mithai,Bakery,0.5043
+1686,Cafe,Italian,0.3775
+1687,North Indian,South Indian,0.43
+1688,North Indian,North Indian,0.36
+1689,Bakery,Kashmiri,0.2945
+1690,Japanese,American,0.39
+1691,North Indian,Ice Cream,0.4082
+1692,Cafe,Beverages,0.275
+1693,North Indian,North Indian,0.8961
+1694,Continental,North Indian,0.295
+1695,North Indian,Beverages,0.4015
+1696,North Indian,Chinese,0.6483
+1697,North Indian,North Indian,0.255
+1698,Cafe,Cafe,0.165
+1699,Fast Food,Mithai,0.2239
+1700,Chinese,Pizza,0.455
+1701,Chinese,Desserts,0.6987
+1702,North Indian,North Indian,0.56
+1703,Raw Meats,Mithai,0.5299
+1704,Cafe,Continental,0.405
+1705,Burger,Japanese,0.35
+1706,Street Food,Mithai,0.649
+1707,North Indian,Bakery,0.5311
+1708,North Indian,Nepalese,0.5551
+1709,North Indian,Chinese,0.395
+1710,Continental,North Indian,0.6
+1711,Hawaiian,Spanish,0.25
+1712,Asian,North Indian,0.35
+1713,North Indian,Chinese,0.5
+1714,French,French,0.565
+1715,Kashmiri,Cafe,0.623
+1716,Biryani,Biryani,0.65
+1717,Cafe,Cafe,0.36
+1718,Chinese,Kashmiri,0.2945
+1719,Chinese,North Indian,0.42
+1720,South Indian,North Indian,0.38
+1721,Chinese,Fast Food,0.47
+1722,Finger Food,Finger Food,0.5672
+1723,North Indian,Pizza,0.5087
+1724,Italian,Steak,0.275
+1725,South Indian,Ice Cream,0.6255
+1726,Fast Food,North Indian,0.73
+1727,North Indian,Chinese,0.42
+1728,North Indian,Bakery,0.6368
+1729,American,Fast Food,0.585
+1730,Chinese,Nepalese,0.5551
+1731,Asian,Cafe,0.41
+1732,North Indian,North Indian,0.565
+1733,Korean,Goan,0.175
+1734,Thai,North Indian,0.645
+1735,Cafe,Chinese,0.3869
+1736,North Indian,South Indian,0.4819
+1737,Hyderabadi,Cafe,0.365
+1738,Cafe,Bakery,0.25
+1739,German,BBQ,0.74
+1740,Bakery,North Indian,0.37
+1741,Cafe,North Indian,0.22
+1742,Raw Meats,Nepalese,0.5551
+1743,Chinese,Mughlai,0.435
+1744,Bakery,Fast Food,0.345
+1745,Bakery,Street Food,0.6682
+1746,Chinese,Chinese,0.285
+1747,Mexican,Lucknowi,0.5606
+1748,Italian,Hyderabadi,0.3918
+1749,North Indian,North Indian,0.685
+1750,Juices,Bakery,0.565
+1751,Raw Meats,Beverages,0.675
+1752,Fast Food,North Indian,0.66
+1753,North Indian,Hyderabadi,0.3918
+1754,North Indian,North Indian,0.315
+1755,Street Food,Mithai,0.2239
+1756,Cafe,North Indian,0.275
+1757,North Indian,North Indian,0.513
+1758,American,American,0.565
+1759,Asian,North Indian,0.54
+1760,North Indian,North Indian,0.535
+1761,Pizza,Burger,0.29
+1762,North Indian,North Indian,0.5954
+1763,Tibetan,Bakery,0.66
+1764,Continental,North Indian,0.465
+1765,Fast Food,Tea,0.1975
+1766,Mughlai,South Indian,0.3771
+1767,Chinese,Continental,0.215
+1768,Mexican,North Indian,0.685
+1769,Chinese,North Indian,0.385
+1770,Fast Food,North Indian,0.705
+1771,Bakery,Street Food,0.59
+1772,Chinese,Fast Food,0.355
+1773,North Indian,Healthy Food,0.2933
+1774,American,American,0.56
+1775,Asian,Modern Indian,0.245
+1776,Street Food,Desserts,0.6046
+1777,Fast Food,Ice Cream,0.4812
+1778,Chinese,Healthy Food,0.305
+1779,Japanese,Burger,0.26
+1780,American,American,0.61
+1781,Chinese,Chinese,0.435
+1782,Continental,Continental,0.475
+1783,Continental,Modern Indian,0.38
+1784,North Indian,North Indian,0.6506
+1785,Mexican,Mexican,0.615
+1786,North Indian,Mithai,0.2454
+1787,North Indian,Bakery,0.2294
+1788,Desserts,South Indian,0.7
+1789,Chinese,Chinese,0.66
+1790,Ice Cream,Mithai,0.745
+1791,North Indian,North Indian,0.505
+1792,North Indian,Street Food,0.4393
+1793,Fast Food,American,0.56
+1794,North Indian,North Indian,0.42
+1795,Mithai,Mithai,0.2592
+1796,North Indian,North Indian,0.88
+1797,Seafood,Chinese,0.345
+1798,Mexican,Mexican,0.345
+1799,Fast Food,Ice Cream,0.7846
+1800,North Indian,Raw Meats,0.4373
+1801,Seafood,North Indian,0.305
+1802,Street Food,Mithai,0.5963
+1803,Chinese,Fast Food,0.395
+1804,North Indian,North Indian,0.71
+1805,Italian,North Indian,0.265
+1806,Italian,North Indian,0.62
+1807,Bakery,North Indian,0.67
+1808,Kashmiri,North Indian,0.7415
+1809,Chinese,Pizza,0.2441
+1810,Pizza,North Indian,0.355
+1811,North Indian,Street Food,0.665
+1812,North Indian,Fast Food,0.6822
+1813,Chinese,North Indian,0.535
+1814,Fast Food,Fast Food,0.72
+1815,Desserts,Cafe,0.255
+1816,North Indian,Tea,0.5563
+1817,North Indian,Tibetan,0.2691
+1818,North Indian,North Indian,0.345
+1819,Street Food,Mithai,0.7202
+1820,North Indian,North Indian,0.465
+1821,Fast Food,Raw Meats,0.6583
+1822,North Indian,Beverages,0.5384
+1823,North Indian,Chinese,0.775
+1824,North Indian,Mughlai,0.5272
+1825,American,North Indian,0.615
+1826,Bakery,Bakery,0.3764
+1827,Fast Food,Street Food,0.73
+1828,Mughlai,Cafe,0.41
+1829,Mughlai,North Indian,0.835
+1830,Cafe,Bengali,0.415
+1831,French,North Indian,0.32
+1832,North Indian,Burger,0.315
+1833,Continental,North Indian,0.4
+1834,Raw Meats,Chinese,0.45
+1835,Street Food,Mithai,0.535
+1836,Bakery,Biryani,0.2885
+1837,North Indian,North Indian,0.465
+1838,Cafe,Continental,0.34
+1839,Italian,Mediterranean,0.3
+1840,North Indian,Raw Meats,0.7403
+1841,Street Food,Street Food,0.805
+1842,Chinese,Raw Meats,0.6417
+1843,North Indian,North Indian,0.33
+1844,Chinese,North Indian,0.855
+1845,Continental,North Indian,0.725
+1846,Arabian,Indian,0.53
+1847,Chinese,Desserts,0.31
+1848,Continental,Biryani,0.685
+1849,North Indian,North Indian,0.77
+1850,North Indian,North Indian,0.3
+1851,North Indian,Continental,0.4
+1852,North Indian,North Indian,0.585
+1853,North Indian,Chinese,0.235
+1854,American,Mexican,0.39
+1855,North Indian,Mithai,0.1851
+1856,Mithai,Bakery,0.265
+1857,South Indian,North Indian,0.285
+1858,North Indian,Ice Cream,0.3831
+1859,Bakery,North Indian,0.7404
+1860,South Indian,Mithai,0.585
+1861,Pizza,South Indian,0.29
+1862,Burger,Cafe,0.695
+1863,North Indian,South Indian,0.46
+1864,Bakery,Bakery,0.6618
+1865,Asian,North Indian,0.265
+1866,Finger Food,North Indian,0.36
+1867,North Indian,Assamese,0.4431
+1868,Bakery,Bakery,0.6687
+1869,Italian,American,0.375
+1870,Fast Food,Cafe,0.24
+1871,North Indian,North Indian,0.4
+1872,Chinese,Chinese,0.5385
+1873,North Indian,North Indian,0.56
+1874,Cafe,Cafe,0.685
+1875,Mediterranean,Caribbean,0.27
+1876,Mughlai,North Indian,0.365
+1877,Korean,Finger Food,0.275
+1878,Bakery,Bakery,0.32
+1879,Pizza,Caribbean,0.57
+1880,South Indian,Chinese,0.1363
+1881,North Indian,North Indian,0.62
+1882,Burger,Italian,0.305
+1883,Fast Food,North Eastern,0.3921
+1884,Mithai,North Indian,0.705
+1885,Bakery,Fast Food,0.555
+1886,South Indian,Mithai,0.37
+1887,North Indian,Fast Food,0.3915
+1888,North Indian,North Indian,0.955
+1889,Raw Meats,South Indian,0.4819
+1890,North Indian,North Indian,0.59
+1891,Coffee and Tea,American,0.245
+1892,North Indian,North Indian,0.76
+1893,Street Food,Juices,0.3592
+1894,North Indian,Beverages,0.2422
+1895,Continental,North Indian,0.455
+1896,Bakery,Mithai,0.4957
+1897,Cafe,Cafe,0.81
+1898,Fast Food,Tea,0.1975
+1899,North Indian,American,0.64
+1900,Asian,Hawaiian,0.335
+1901,North Indian,Fast Food,0.5786
+1902,North Indian,North Indian,0.74
+1903,North Indian,North Indian,0.34
+1904,European,Finger Food,0.575

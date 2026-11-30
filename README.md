@@ -107,7 +107,7 @@ Technologies
 - Joblib
 Installation & Setup
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/Cuisine-Classification-System.git
+git clone https://github.com/jibinmv/Cuisine-Classification-System.git
 cd Cuisine-Classification-System
 2. Create and activate a virtual environment
 Windows PowerShell:

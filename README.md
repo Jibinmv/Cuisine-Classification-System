@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🍽️ Cuisine Classification System
 
 **Cognifyz Technologies — Machine Learning Internship | Task 3**
